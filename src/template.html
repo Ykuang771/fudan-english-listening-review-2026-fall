@@ -1,0 +1,300 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英语视听 · 中英对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f5;color:#172e31;font:16px system-ui,"Microsoft YaHei",sans-serif}header,main{max-width:1020px;margin:auto;padding:0 24px}header{padding-top:24px}nav{display:flex;align-items:baseline;gap:16px;margin:8px 0}nav strong{white-space:nowrap;font-size:14px;color:#546863}nav div{display:flex;gap:5px;flex-wrap:wrap}a,button{font:inherit;color:#234f4b;cursor:pointer}a{display:grid;place-items:center;background:#e7eeea;height:33px;width:33px;border-radius:8px;text-decoration:none;font-size:14px;font-variant-numeric:tabular-nums}a:hover,button:hover{background:#cee4dd}a[aria-current]{background:#146458;color:white;font-weight:bold}#bar{position:sticky;z-index:50;isolation:isolate;top:0;padding:20px 0 16px;background:#f7f8f5;border-bottom:1px solid #cbd6d2}h1{font-size:22px;line-height:1.4;margin:0 0 14px}h1 small{font:600 14px system-ui;color:#137265;margin-right:15px}.controls{display:flex;align-items:center;gap:14px}audio{flex:1;min-width:0;height:48px}button{display:flex;align-items:center;gap:15px;background:#e3efea;border:none;border-radius:24px;height:46px;padding:0 16px;white-space:nowrap;font-size:15px;font-weight:600}button b{color:#07715b;font-size:18px}button:active{transform:scale(.97)}section{padding:22px 0;border-bottom:1px solid #dee5e1}p{margin:0;font-size:17px;line-height:1.85;color:#50675f}p[lang=en]{font:21px/1.6 Georgia,"Times New Roman",serif;color:#132b31;margin-bottom:9px}article{padding-bottom:30vh}#warn{color:#963e19}button:focus-visible,a:focus-visible{outline:3px solid #bb7330}
+@media(max-width:700px){header,main{padding-inline:15px}header{padding-top:9px}nav{gap:10px}nav div{display:grid;grid-template-columns:repeat(8,1fr);flex:1}a{width:auto;height:30px}h1{font-size:18px}#bar{padding:12px 0}.controls{gap:5px}button{font-size:13px;gap:6px;padding:0 10px}p[lang=en]{font-size:19px}p{font-size:16px}}
+
+nav{align-items:center}nav div{gap:4px}nav a{height:48px;width:33px;line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-weight:600}nav a small{font-size:11px;color:#506d65;font-weight:400}nav a.heard:not([aria-current]){background:#d7ebe1}nav a.heard small{font-weight:650}nav a[aria-current] small{color:#e4fff5}
+aside{margin:18px 0 2px;padding:15px 20px;background:#eaf1ed;border-left:3px solid #6c9e8f;border-radius:0 10px 10px 0}aside strong{display:block;font-size:12px;color:#246354;letter-spacing:.06em;margin-bottom:6px}aside p[lang=en]{font:16px/1.5 Georgia,serif;margin-bottom:6px}aside p{font:14px/1.7 system-ui,"Microsoft YaHei",sans-serif;color:#35534b}
+@media(max-width:1000px){nav div{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));flex:1}nav a{width:auto;height:42px}}
+@media(max-width:700px){nav div{grid-template-columns:repeat(8,minmax(0,1fr))}nav a{font-size:13px;gap:3px}aside{padding:11px 13px}aside p[lang=en]{font-size:15px}}
+
+header{padding-top:8px}.label,.legend{display:flex;align-items:center;gap:12px;font-size:14px;color:#236257;flex-wrap:wrap}.label{margin-top:15px;row-gap:4px}.label strong{font-size:16px;color:#172e31}.label em{font-style:normal;color:#536961}
+nav a,nav a.heard:not([aria-current]),nav a[aria-current],.legend span{background:var(--bg,#e5ebe8);color:var(--ink,#203f39)}
+nav a[data-level="0"],.legend span:nth-child(1){--bg:#eff1ef;--ink:#061e1b}
+nav a[data-level="1"],.legend span:nth-child(2){--bg:#d6f4e4;--ink:#061e1b}
+nav a[data-level="2"],.legend span:nth-child(3){--bg:#b8ebd4;--ink:#061e1b}
+nav a[data-level="3"],.legend span:nth-child(4){--bg:#97dfc2;--ink:#061e1b}
+nav a[data-level="4"],.legend span:nth-child(5){--bg:#73d1b0;--ink:#061e1b}
+nav a[data-level="5"],.legend span:nth-child(6){--bg:#50c19f;--ink:#061e1b}
+nav a[data-level="6"],.legend span:nth-child(7){--bg:#32ae91;--ink:#061e1b}
+nav a[data-level="7"],.legend span:nth-child(8){--bg:#219980;--ink:#061e1b}
+nav a[data-level="8"],.legend span:nth-child(9){--bg:#16836f;--ink:#fff}
+nav a[data-level="9"],.legend span:nth-child(10){--bg:#116d60;--ink:#fff}
+nav a[data-level="10"],.legend span:nth-child(11){--bg:#0d574f;--ink:#fff}
+nav a[data-level="11"],.legend span:nth-child(12){--bg:#08413f;--ink:#fff}
+nav a[data-level="12"],.legend span:nth-child(13){--bg:#042b2e;--ink:#fff}
+nav a small,nav a[aria-current] small{color:inherit}
+nav a[aria-current]{outline:2px solid #b65c16;outline-offset:1px}
+nav a:hover{filter:brightness(.93)}
+.legend{gap:5px;font-size:12px;color:#51665f}.legend span{border-radius:4px;padding:2px 0;width:32px;text-align:center}
+@media(min-width:1001px){#book,#work{display:grid;grid-template-columns:repeat(24,1fr);width:100%;gap:6px}nav a{width:auto}}
+@media(max-width:700px){.label{font-size:12px;column-gap:8px;margin-top:10px}.label strong{font-size:14px}}
+
+article,aside{isolation:isolate}article section,aside{position:relative;scroll-margin-top:145px}
+::highlight(spoken){background-color:#dcedff;color:#173b59}
+mark::highlight(spoken){background-color:#ffe19b;color:#573800}
+p[lang=en]::selection{background:#b3e0d1;color:#103e34}
+
+mark{background:#ffe19b;color:#573800;box-shadow:0 1px #dbab43;border-radius:3px}
+.legend span:nth-last-child(2){width:44px}@media(max-width:600px){.legend{gap:2px;font-size:11px}.legend span{width:18px}.legend span:last-child{width:27px}.legend span:nth-last-child(2){width:35px}}
+nav a{position:relative}
+nav a.starred::after{content:"★";position:absolute;right:-2px;top:-3px;display:grid;place-items:center;width:13px;height:13px;border-radius:50%;background:#ffe49a;color:#804600;font:11px/1 Arial,sans-serif;box-shadow:0 0 0 1px #f7f8f5}
+#star{gap:7px;padding:0 14px;justify-content:center}
+#star svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+#star[aria-pressed=true]{color:#804600;background:#ffedbf}
+#star[aria-pressed=true] svg{fill:#f4b429}
+@media(max-width:700px){
+ #bar{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}
+ #bar h1{margin:0;min-width:0;overflow-wrap:anywhere}
+ #star{grid-row:1;grid-column:2;height:40px;padding:0 10px;gap:4px}
+ .controls,#warn{grid-column:1/-1;min-width:0}
+ #warn:empty{display:none}
+ nav a.starred::after{width:11px;height:11px;font-size:10px;top:-2px}
+}
+@media(min-width:701px){
+ #bar{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center}
+ #bar h1,#warn{grid-column:1/-1}
+ .controls{min-width:0}
+}
+#guide{background:#f0f4f8;border-radius:10px;margin:10px 0 0;padding:0 20px;color:#263f55;font-size:15px;line-height:1.7}
+#guide summary{cursor:pointer;font-size:13px;color:#335f82;font-weight:650;padding:12px 0}
+#guide h2{font-size:18px;line-height:1.45;margin:0 0 6px}
+#guide dl{margin:12px 0;display:grid;grid-template-columns:7em 1fr;gap:9px 12px;border-top:1px solid #d6e1ea;padding-top:12px}
+#guide dt{color:#345e7e;font-weight:650}
+#guide dd{margin:0}
+#takeaway{font:italic 17px/1.5 Georgia,serif;border-top:1px solid #d6e1ea;padding:10px 0 15px}
+@media(max-width:600px){#guide{padding:0 13px;font-size:14px}#guide dl{display:block}#guide dt{margin-top:9px}#guide h2{font-size:16px}}
+
+#quiz{margin-top:14px;border:1px solid #cedfd7;border-radius:12px;padding:0 16px;background:white}
+#quiz summary{cursor:pointer;padding:13px 0;font-size:15px;font-weight:650;color:#146458}
+#quiz[open]:not(.done)~:is(aside,article,#guide){display:none}
+#quiz fieldset{border:0;padding:0;margin:20px 0;min-width:0;font:17px/1.45 Georgia,serif}
+#quiz legend{font-weight:600;margin-bottom:7px;padding:0}
+#quiz label{display:flex;align-items:baseline;gap:7px;padding:8px 6px;cursor:pointer;border-radius:7px}
+#quiz input{accent-color:#146458}
+#quiz label:has(:checked){background:#e7effb}
+#quiz label.right{background:#daf3e6;color:#11563d}
+#quiz label.wrong{background:#ffe8df;color:#8b3415}
+#quiz footer{font:14px/1.65 system-ui;color:#35534b;margin:9px 0}
+#quiz .actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+#quiz button{height:40px}
+#score{font-size:14px}
+</style>
+<header><div class="label"><strong>课本</strong><span>选择题 · Multiple Choice</span><em>选 2 篇，共 20 分</em></div><nav aria-label="课本"><div id="book"></div></nav><div class="label"><strong>作业</strong><span>笔记题 · Note-taking</span><em>10 篇选 1 篇改编</em></div><nav aria-label="作业"><div id="work"></div></nav><div class="legend">已听遍数<span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11–14</span><span>15+</span></div></header>
+<main><div id="bar"><h1><small></small><span></span></h1><div class="controls"><audio controls preload="metadata"></audio><button type="button" id="counter" title="手动记一遍"><span aria-live="polite"></span><b>＋1</b></button></div>
+<button type="button" id="star" aria-label="星标当前音频" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 15 8.4 22 9.4 17 14.3 18.2 21.3 12 18 5.8 21.3 7 14.3 2 9.4 9 8.4Z"/></svg><span>星标</span></button>
+<div id="warn" role="status"></div></div><details id="quiz"><summary>模拟选择题 · 5 题</summary><div id="questions"></div><div class="actions"><button type="button" id="grade">交卷看解析</button><button type="button" id="key">直接看答案</button><output id="score"></output></div></details>
+<aside><strong>人物与观点 · SUMMARY</strong><p lang="en"></p><p lang="zh"></p></aside><details open id="guide"><summary>读懂这篇 · 主旨与易混点</summary><h2></h2><div id="gist"></div><dl></dl><div id="takeaway" lang="en"></div></details><article></article></main>
+<script>
+const data=__DATA__;
+const $=q=>document.querySelector(q),player=$('audio'),counter=$('#counter'),star=$('#star'),links=new Map(),local={};let current;
+const starKey=id=>'geef.star.v1.'+id;
+function isStarred(id){
+ try{return localStorage.getItem(starKey(id))==='1'}catch{return false}
+}
+const starred=new Set(data.filter(row=>isStarred(row.id)).map(row=>row.id));
+star.onclick=()=>{
+ const id=current.id,on=!starred.has(id);
+ try{
+  if(on)localStorage.setItem(starKey(id),'1');else localStorage.removeItem(starKey(id));
+ }catch{
+  $('#warn').textContent='无法保存星标，请检查浏览器的本地存储权限。';return;
+ }
+ if(on)starred.add(id);else starred.delete(id);
+ badge(current,local['geef.listen.v1.'+id]||0);
+};
+function badge(row,n){
+ const a=links.get(row.id);local['geef.listen.v1.'+row.id]=n;
+ a.querySelector('small').textContent=n+'遍';
+ a.classList.toggle('heard',n>0);a.dataset.level=n>=15?12:n>=11?11:n;
+ const on=starred.has(row.id);
+ a.classList.toggle('starred',on);
+ a.title=row.group+' '+row.num+' · '+row.title+' · 已听 '+n+' 遍'+(on?' · 已星标':'');
+ a.setAttribute('aria-label',a.title);
+ if(row===current){
+  $('#counter span').textContent='已听 '+n+' 遍';
+  star.setAttribute('aria-pressed',String(on));
+  star.title=on?'取消星标':'添加星标';
+  $('#star span').textContent=on?'已星标':'星标';
+ }
+}
+function refresh(){for(const row of data){
+ if(isStarred(row.id))starred.add(row.id);else starred.delete(row.id);
+ try{badge(row,Number(localStorage.getItem('geef.listen.v1.'+row.id))||0)}catch{}
+}}
+for(const row of data){
+ let a=document.createElement('a');a.href='#'+row.id;a.title=row.group+' '+row.num+' · '+row.title;a.textContent=row.num;a.setAttribute('aria-label',a.title);
+ a.append(document.createElement('small'));links.set(row.id,a);
+ let saved=0;try{saved=Number(localStorage.getItem('geef.listen.v1.'+row.id))||0}catch{}badge(row,saved);$(row.group==='课本'?'#book':'#work').append(a);
+}
+function count(add=0){
+ let key='geef.listen.v1.'+current.id,n=local[key]||0;
+ try{n=Math.max(n,Number(localStorage.getItem(key))||0)+add;localStorage.setItem(key,String(n))}
+ catch(e){n=(local[key]||0)+add;$('#warn').textContent='当前浏览器禁用了本地存储，计数仅本次有效。'}
+ badge(current,n);
+}
+counter.onclick=()=>count(1);
+
+function renderQuiz(){
+ const box=$('#quiz'),qs=current.quiz;
+ box.hidden=!qs;box.open=false;box.classList.remove('done');
+ $('#questions').replaceChildren();$('#score').textContent='';
+ if(!qs)return;
+ const letters='ABCD';
+ const fields=qs.map(([q,opts,answer,note],i)=>{
+  const f=document.createElement('fieldset'),l=document.createElement('legend');
+  l.textContent=(i+1)+'. '+q;f.append(l);
+  opts.forEach((o,j)=>{
+   const label=document.createElement('label'),input=document.createElement('input');
+   input.type='radio';input.name='item'+i;input.value=j;
+   label.append(input,letters[j]+'. '+o);f.append(label);
+  });
+  const x=document.createElement('footer');x.hidden=true;x.textContent='答案 '+letters[answer]+' · '+note;f.append(x);
+  $('#questions').append(f);return f;
+ });
+ const grade=$('#grade'),key=$('#key');
+ grade.textContent='交卷看解析';key.hidden=false;key.style.display='';
+ function finish(direct){
+  const chosen=fields.map(f=>f.querySelector(':checked'));
+  if(!direct&&chosen.includes(null)){
+   $('#score').textContent='还有 '+chosen.filter(x=>!x).length+' 题未选';return;
+  }
+  let total=0;
+  fields.forEach((f,i)=>{
+   const a=qs[i][2];
+   f.querySelectorAll('input').forEach((el,j)=>{
+    el.disabled=true;
+    if(j===a)el.parentElement.classList.add('right');
+    else if(el.checked)el.parentElement.classList.add('wrong');
+   });
+   if(chosen[i]?.value===String(a))total++;
+   f.querySelector('footer').hidden=false;
+  });
+  box.classList.add('done');key.style.display='none';
+  $('#score').textContent=direct?'答案与解析已显示':'答对 '+total+' / 5';
+  grade.textContent='重做';grade.onclick=()=>{renderQuiz();box.open=true};
+  box.scrollIntoView({block:'start'});
+ }
+ grade.onclick=()=>finish(false);key.onclick=()=>finish(true);
+}
+$('#quiz').ontoggle=()=>{$('#quiz').style.scrollMarginTop=($('#bar').offsetHeight+8)+'px'};
+function show(){
+ let id=location.hash.slice(1);if(id==='p')id='P3-1';
+ current=data.find(r=>r.id===id)||data[0];
+ for(const [k,a] of links)if(k===current.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+ player.pause();player.src=current.audio;
+ $('h1 small').textContent=current.group+' '+String(current.num).padStart(2,'0');$('h1 span').textContent=current.title;
+ document.title=current.title+' · 英语视听';count();
+ $('aside [lang=en]').textContent=current.summary[0];$('aside [lang=zh]').textContent=current.summary[1];
+ const [question,gist,...points]=current.guide;
+ $('#guide h2').textContent=question;
+ $('#gist').textContent=gist;
+ $('#takeaway').textContent=points.pop();
+ $('#guide dl').replaceChildren(...points.map((text,i)=>{
+  const el=document.createElement(i%2?'dd':'dt');el.textContent=text;return el
+ }));
+ $('article').replaceChildren(...current.pairs.map(([en,zh])=>{
+ const s=document.createElement('section'),a=document.createElement('p'),b=document.createElement('p');a.lang='en';a.textContent=en;b.lang='zh';b.textContent=zh;s.append(a,b);return s}));
+ renderQuiz();initReading();window.scrollTo(0,0)
+}
+let blocks=[],active=-1,readFrame=0;
+function initReading(){
+ painted=[];blocks=[$('aside'),...document.querySelectorAll('article section')];
+ active=-1;CSS.highlights?.delete('spoken');cancelAnimationFrame(readFrame);
+}
+function speechRange(node,start,end){
+ const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+ const r=new Range();let offset=0,begun=false;
+ for(let t;t=walker.nextNode();){
+  const limit=offset+t.length;
+  if(!begun&&start<limit){r.setStart(t,start-offset);begun=true}
+  if(begun&&end<=limit){r.setEnd(t,end-offset);return r}
+  offset=limit;
+ }
+}
+function syncSpeech(force=false){
+ if(!current||!CSS.highlights)return;
+ const t=player.currentTime,cues=current.cues;
+ let lo=0,hi=cues.length;
+ while(lo<hi){const mid=(lo+hi)>>1;if(cues[mid][0]<=t)lo=mid+1;else hi=mid}
+ const index=player.ended||!t?-1:lo-1;
+ if(!force&&index===active)return;
+ active=index;
+ CSS.highlights.delete('spoken');
+ if(index<0)return;
+ const [,p,a,b,c,d]=cues[index],section=blocks[p+1];
+ const ranges=[speechRange(section.firstElementChild,a,b),speechRange(section.lastElementChild,c,d)].filter(Boolean);
+ CSS.highlights.set('spoken',new Highlight(...ranges));
+}
+function tick(){
+ syncSpeech();if(!player.paused&&!player.ended)readFrame=requestAnimationFrame(tick);
+}
+player.addEventListener('playing',()=>{cancelAnimationFrame(readFrame);tick()});
+for(const ev of ['pause','timeupdate','seeking','seeked','ended','loadedmetadata','ratechange'])player.addEventListener(ev,()=>syncSpeech());
+
+let painted=[];
+function clearMarks(){
+ for(const node of painted){node.textContent=node.textContent;node.classList.remove('matched')}
+ painted=[];
+}
+function markSelection(){
+ const sel=getSelection();
+ if(!sel.rangeCount||sel.isCollapsed){clearMarks();return}
+ const r=sel.getRangeAt(0);
+ const en=r.startContainer.parentElement?.closest('p[lang=en]');
+ if(!en || !en.contains(r.endContainer)){if(!painted.some(p=>r.intersectsNode(p)))clearMarks();return}
+ clearMarks();
+ const block=en.parentElement,zh=block.querySelector('p[lang=zh]'),idx=blocks.indexOf(block);
+ if(idx<0||!zh)return;
+ const l=r.startOffset,h=r.endOffset;
+ if(!en.textContent.slice(l,h).trim())return;
+
+ const [groups,links]=current.align[idx],english=en.textContent,txt=zh.textContent;
+ const tokens=[...english.matchAll(/[a-zA-Z0-9]+(?:[.'’\-][a-zA-Z0-9]+)*/g)];
+ const selected=tokens.filter(t=>t.index<h&&t.index+t[0].length>l);
+ if(!selected.length)return;
+ const lo=selected[0].index,hi=selected.at(-1).index+selected.at(-1)[0].length;
+ const runs=[];
+ for(const [a,b,c,d] of groups){
+  if(b<=lo||a>=hi)continue;
+  const part=selected.filter(t=>t.index>=a&&t.index<b);
+  if(!part.length)continue;
+  const from=part[0].index,to=part.at(-1).index+part.at(-1)[0].length;
+  const exact=links.find(w=>w[0]===from&&w[1]===to);
+  let start,end;
+  if(part.length>1&&!/[a-z0-9]/i.test(english.slice(a,from)+english.slice(to,b))){
+   start=c;end=d;
+  }else if(exact){
+   start=exact[2];end=exact.at(-1)+1;
+  }else if(part.length>1){
+   const hits=links.filter(w=>w[0]>=from&&w[1]<=to);
+   if(!hits.length)continue;
+   const positions=hits.flatMap(w=>w.slice(2));
+   start=Math.min(...positions);end=Math.max(...positions)+1;
+   // Complete a clause whose final predicate moves to the end in Chinese.
+   const rest=english.slice(to,b);
+   const prefix=english.slice(a,from).trim();
+   if(!/[a-z0-9]/i.test(rest)&&/^(?:(?:and|but|how|do|does|did|the|so)\b[ ,]*)+$/i.test(prefix)){
+    start=c;end=d;
+   }
+   if(end-start>Math.max(14,(to-from)*1.1)&&part.length<=3)continue;
+  }else continue;
+  while(start<end&&/[\s，。！？、；：“”]/.test(txt[start]))start++;
+  while(end>start&&/[\s，。！？、；：“”]/.test(txt[end-1]))end--;
+  if(start<end)runs.push([start,end]);
+ }
+ if(!runs.length)return;
+ painted.push(zh);
+ const frag=document.createDocumentFragment();let pos=0;
+ for(const [a,b] of runs){
+  const m=document.createElement('mark');m.textContent=txt.slice(a,b);frag.append(txt.slice(pos,a),m);pos=b
+ }
+ frag.append(txt.slice(pos));zh.replaceChildren(frag)
+}
+let selectionFrame;
+document.addEventListener('selectionchange',()=>{cancelAnimationFrame(selectionFrame);selectionFrame=requestAnimationFrame(()=>{markSelection();syncSpeech(true)})});
+
+window.addEventListener('hashchange',show);window.addEventListener('storage',refresh);window.addEventListener('pageshow',refresh);show()
+</script></html>
+
